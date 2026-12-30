@@ -10,6 +10,7 @@
   <a href="https://github.com/radhakishan404/sshipit/issues"><img alt="GitHub issues" src="https://img.shields.io/github/issues/radhakishan404/sshipit?style=for-the-badge&logo=github"></a>
   <a href="https://github.com/radhakishan404/sshipit/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/radhakishan404/sshipit/ci.yml?style=for-the-badge&label=CI"></a>
   <a href="https://github.com/radhakishan404/sshipit/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/github/license/radhakishan404/sshipit?style=for-the-badge"></a>
+  <a href="https://github.com/sponsors/radhakishan404"><img alt="Sponsor" src="https://img.shields.io/badge/Sponsor-❤-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white"></a>
 </p>
 
 <p align="center">
@@ -164,6 +165,16 @@ It includes:
 - post templates (X/LinkedIn/Reddit/dev.to)
 - repeatable content strategy for stars + users
 
+## 💖 Support development
+
+SSHipIt is MIT-licensed and free to self-host. If it saves you deploy time, you can support ongoing work:
+
+- **[GitHub Sponsors](https://github.com/sponsors/radhakishan404)** — monthly support (enable after you join the Sponsors program)
+- **Star + share** the repo — helps other indie devs find a self-hosted deploy option
+- **Open an issue** with your stack (Next, Vite, PM2, etc.) — real use cases drive the roadmap
+
+Maintainers: add a `FUNDING.yml` entry in your fork if you run a downstream variant; upstream sponsorship goes to this project.
+
 ## 🤝 Contributing
 
 - Read [`CONTRIBUTING.md`](./CONTRIBUTING.md)
@@ -185,7 +196,7 @@ To complete project hygiene, set these in the repo settings:
 - Description:
   - `Self-hosted CI/CD over SSH for Node.js, Next.js, and React apps`
 - Website:
-  - `https://github.com/radhakishan404/sshipit#readme`
+  - `https://sshipit.vercel.app/`
 - Topics:
   - `cicd`, `self-hosted`, `ssh`, `deployment`, `nodejs`, `nextjs`, `react`, `devops`
 - Enable:
